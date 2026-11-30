@@ -1,0 +1,22 @@
+# This repository is public (GitHub Pages). Keep private or unused files out.
+
+# Old photo, not used by the site
+assets/orhan-torun-previous.jpg
+
+# Private documents: the CV has address, phone and date of birth
+*.docx
+*.doc
+CV/
+*CV*.pdf
+
+# Windows and macOS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors and temporary files
+.vscode/
+.idea/
+*.tmp
+*.bak
+~$*

@@ -3,119 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Orhan Torun, PhD · Resume summary</title>
-<meta name="description" content="One-page resume summary of Orhan Torun, PhD: education, experience, skills, awards and selected publications.">
+<title>Orhan Torun, PhD · Resume</title>
+<meta name="description" content="Resume of Orhan Torun, PhD: FPGA signal processing for radar and electronic warfare, and deep learning for hyperspectral imaging.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e1525'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%238f8cff'%3EOT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@500&display=swap" rel="stylesheet">
 <script>
-  // ?sheet shows only the A4 page, with no toolbar or background (used to make the preview image).
+  // ?sheet shows only the first page, with no toolbar or background (used to make the preview image).
   if (/[?&]sheet/.test(location.search)) document.documentElement.classList.add('sheet-only');
 </script>
 <style>
-/* This page is the source of assets/Orhan-Torun-Resume.pdf and assets/resume-preview.webp.
+/* This page is the source of assets/Orhan-Torun-Resume.pdf and assets/resume-preview.webp (US Letter, US-style resume).
    After editing it, rebuild both from the repository folder (Git Bash, Chrome installed):
      C="/c/Program Files/Google/Chrome/Application/chrome.exe"; U="file:///$(pwd -W)/resume.html"
      "$C" --headless=new --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf="$(pwd -W)/assets/Orhan-Torun-Resume.pdf" "$U"
-     "$C" --headless=new --hide-scrollbars --virtual-time-budget=8000 --window-size=794,1123 --screenshot="$(pwd -W)/assets/resume-preview.webp" "$U?sheet"
-   Everything must fit on one A4 page: open resume.html?sheet and check that nothing runs under the footer.
-   Keep private details (address, phone, date of birth) out: this file and the PDF are public. */
+     "$C" --headless=new --hide-scrollbars --virtual-time-budget=8000 --window-size=816,1056 --screenshot="$(pwd -W)/assets/resume-preview.webp" "$U?sheet"
+   Keep it to two pages, and keep private details (address, phone, date of birth) out: this file and the PDF are public. */
 :root{
-  --text:#0e1525; --muted:#4a5468; --faint:#7a8499; --line:#e2e6ee;
-  --accent:#4f46e5; --accent-text:#3b33c4; --accent-soft:#eef0ff;
+  --ink:#111; --soft:#333; --link:#1d4ed8;
+  --serif:'Tinos','Times New Roman',Times,serif;
   --sans:'Inter','Segoe UI',system-ui,-apple-system,Roboto,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
 }
-@page{size:A4;margin:0}
+@page{size:letter;margin:.5in .6in}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{background:#e6e9f0;color:var(--text);font:8.8pt/1.45 var(--sans);-webkit-font-smoothing:antialiased;
-  -webkit-print-color-adjust:exact;print-color-adjust:exact}
-a{color:inherit;text-decoration:none}
+body{background:#e6e9f0;color:var(--ink);font:10.5pt/1.3 var(--serif);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:var(--link);text-underline-offset:1.5pt}
 
 /* screen toolbar */
-.toolbar{max-width:210mm;margin:24px auto 0;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font:500 14px var(--sans)}
-.toolbar a{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:11px;border:1px solid #d3d8e3;background:#fff;color:var(--text)}
-.toolbar a.primary{background:var(--text);border-color:var(--text);color:#fff}
+.toolbar{max-width:8.5in;margin:24px auto 0;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font:500 14px var(--sans)}
+.toolbar a{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:11px;border:1px solid #d3d8e3;background:#fff;color:#0e1525;text-decoration:none}
+.toolbar a.primary{background:#0e1525;border-color:#0e1525;color:#fff}
 .toolbar svg{width:16px;height:16px}
 
-/* the A4 page */
-.sheet{width:210mm;height:297mm;margin:16px auto 40px;padding:12mm 15mm 9mm;background:#fff;box-shadow:0 2px 6px rgba(14,21,37,.08),0 18px 50px rgba(14,21,37,.14);
-  display:flex;flex-direction:column;overflow:hidden;position:relative}
-.sheet::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--accent)}
+/* the paper: on screen one long sheet, in print US Letter pages with the margins above */
+.sheet{width:8.5in;min-height:11in;margin:16px auto 40px;padding:.5in .6in;background:#fff;box-shadow:0 2px 6px rgba(14,21,37,.08),0 18px 50px rgba(14,21,37,.14)}
 
-header{display:grid;grid-template-columns:1fr auto;gap:8mm;align-items:center;padding-bottom:4.2mm;border-bottom:1px solid var(--line)}
-h1{font-size:24pt;line-height:1.05;letter-spacing:-.03em;font-weight:800}
-h1 span{font-size:10.5pt;font-weight:600;color:var(--faint);letter-spacing:0;vertical-align:.9em;margin-left:4px}
-.role{font-size:10.6pt;font-weight:600;color:var(--accent-text);margin-top:2mm}
-.tagline{font-size:9pt;color:var(--muted);margin-top:.6mm}
-.contact{display:flex;flex-wrap:wrap;gap:1.2mm 4.2mm;margin-top:2.8mm;font-size:8.2pt;color:var(--muted)}
-.contact span{display:inline-flex;align-items:center;gap:1.4mm}
-.contact svg{width:3.1mm;height:3.1mm;color:var(--accent);flex:none}
-.photo{width:23mm;height:27.5mm;border-radius:3.2mm;object-fit:cover;border:1.1mm solid var(--accent)}
+header{text-align:center}
+h1{font-size:20pt;font-weight:700;line-height:1.15}
+.contact{margin-top:2pt;display:flex;flex-wrap:wrap;justify-content:center}
+.contact span{white-space:nowrap}
+.contact span+span::before{content:"|";margin:0 .5em;color:var(--ink)}
 
-.body{flex:1;min-height:0;padding-top:4.4mm}
-.body>*+*{margin-top:4.2mm}
-h2{font:500 7.5pt var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--accent-text);display:flex;align-items:center;gap:2.2mm;margin-bottom:2.2mm}
-h2::before{content:"";width:6mm;height:.5mm;background:var(--accent);border-radius:1px}
-h2::after{content:"";flex:1;height:1px;background:var(--line);margin-left:1mm}
+h2{font-size:11.5pt;font-weight:700;text-transform:uppercase;letter-spacing:.03em;text-align:center;border-bottom:1.1pt solid var(--ink);padding-bottom:1pt;margin:10pt 0 5pt;break-after:avoid}
+.summary{text-align:justify;text-indent:.4in}
 
-.profile{color:var(--muted)}
-.profile strong{color:var(--text);font-weight:600}
+.skills p+p{margin-top:.5pt}
 
-.entry+.entry{margin-top:2.6mm}
-.entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
-.entry h3{font-size:9.6pt;font-weight:700;letter-spacing:-.01em;line-height:1.3}
-.entry h3 small{font-size:8.8pt;font-weight:500;color:var(--muted);letter-spacing:0}
-.when{font:500 7.5pt var(--mono);color:var(--accent-text);white-space:nowrap}
-.where{color:var(--muted);font-size:8.5pt}
-.gpa{font:500 7pt var(--mono);color:var(--accent-text);background:var(--accent-soft);padding:.3mm 1.6mm;border-radius:1.2mm;margin-left:1.8mm;vertical-align:.3mm;white-space:nowrap}
-.note{color:var(--muted);font-size:8.4pt;margin-top:.5mm}
-.note i{color:var(--text)}
-.entry ul{list-style:none;margin-top:1mm;display:grid;gap:.5mm}
-.entry li,.pubs li{position:relative;padding-left:3.4mm;font-size:8.4pt;color:var(--muted)}
-.entry li::before{content:"";position:absolute;left:.5mm;top:.62em;width:1.2mm;height:1.2mm;border-radius:50%;background:var(--faint)}
+.job{break-inside:avoid}
+.job+.job{margin-top:6pt}
+.job h3,.job .org{font-size:10.5pt;font-weight:700}
+.dot{margin:0 .3em}
+ul{padding-left:.3in}
+li{padding-left:.02in;margin-top:1pt;break-inside:avoid}
+li::marker{font-size:.85em}
+.job ul{margin-top:1pt}
 
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:9mm}
-.skills{display:grid;gap:1.6mm;font-size:8.3pt;color:var(--muted)}
-.skills b{color:var(--text);font-weight:600}
-.awards{list-style:none;display:grid;gap:1.6mm}
-.awards li{display:grid;grid-template-columns:9mm 1fr;gap:1.4mm;font-size:8.2pt;color:var(--muted);line-height:1.4}
-.awards .yr{font:500 7.4pt var(--mono);color:var(--accent-text);padding-top:.25mm}
-.awards b{color:var(--text);font-weight:600}
+.edu{display:grid;grid-template-columns:1fr auto;column-gap:16pt}
+.edu .note{grid-column:1/-1;padding-left:.2in;margin-bottom:3pt;color:var(--soft)}
+.edu .note:last-child{margin-bottom:0}
+.edu .yr{text-align:right}
 
-.pubs{list-style:none;display:grid;gap:1.5mm}
-.pubs li::before{content:"";position:absolute;left:.3mm;top:.55em;width:1.4mm;height:1.4mm;border-radius:.3mm;background:var(--accent)}
-.pubs b{display:block;color:var(--text);font-weight:600;font-size:8.6pt;line-height:1.35}
-.pubs u{text-decoration:none;color:var(--text);font-weight:600}
+.pubs li+li{margin-top:2pt}
 
-footer{display:flex;justify-content:space-between;gap:4mm;margin-top:3mm;padding-top:2.4mm;border-top:1px solid var(--line);font-size:7.5pt;color:var(--faint)}
-footer a{color:var(--accent-text)}
+.awards{display:grid;grid-template-columns:.9in 1fr;row-gap:1.5pt}
 
-/* preview mode: just the page */
+/* preview mode: just what the PDF's first page holds (Summary, Skills, Experience) */
 .sheet-only body{background:#fff}
 .sheet-only .toolbar{display:none}
 .sheet-only .sheet{margin:0;box-shadow:none}
+.sheet-only main>section:nth-of-type(n+4){display:none}
 
 @media print{
   body{background:#fff}
   .toolbar{display:none}
-  .sheet{margin:0;box-shadow:none}
+  .sheet{width:auto;min-height:0;margin:0;padding:0;box-shadow:none}
 }
 
 /* phones and small windows: let the page reflow (not in ?sheet mode, which must look like the PDF) */
 @media screen and (max-width:860px){
-  :root:not(.sheet-only) body{font-size:10pt}
+  :root:not(.sheet-only) body{font-size:11.5pt}
   :root:not(.sheet-only) .toolbar{margin:16px 16px 0}
-  :root:not(.sheet-only) .sheet{width:auto;height:auto;margin:12px 16px 32px;padding:28px 20px 20px;border-radius:12px;overflow:visible}
-  :root:not(.sheet-only) .sheet::before{border-radius:12px 12px 0 0}
-  :root:not(.sheet-only) header{grid-template-columns:1fr}
-  :root:not(.sheet-only) .photo{grid-row:1;width:22mm;height:26mm}
-  :root:not(.sheet-only) .cols{grid-template-columns:1fr;gap:4.2mm}
-  :root:not(.sheet-only) .entry-head{flex-direction:column;gap:0}
-  :root:not(.sheet-only) .entry-head .when{order:-1}
-  :root:not(.sheet-only) footer{flex-direction:column}
+  :root:not(.sheet-only) .sheet{width:auto;min-height:0;margin:12px 16px 32px;padding:28px 20px;border-radius:12px}
+  :root:not(.sheet-only) .summary{text-indent:0;text-align:left}
+  :root:not(.sheet-only) ul{padding-left:1.2em}
+  :root:not(.sheet-only) .awards{grid-template-columns:3.2em 1fr}
 }
 </style>
 </head>
@@ -128,98 +101,105 @@ footer a{color:var(--accent-text)}
 
 <main class="sheet">
   <header>
-    <div>
-      <h1>Orhan Torun<span>PhD</span></h1>
-      <p class="role">Chief Expert Researcher · TÜBİTAK İLTAREN</p>
-      <p class="tagline">FPGA signal processing for radar &amp; electronic warfare · deep learning for hyperspectral imaging</p>
-      <p class="contact">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ankara, Türkiye</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:torunorhan@outlook.com">torunorhan@outlook.com</a></span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="https://orhan-t.github.io">orhan-t.github.io</a></span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg><a href="https://github.com/orhan-t">github.com/orhan-t</a></span>      </p>
-    </div>
-    <img class="photo" src="assets/orhan-torun.jpg" alt="Portrait of Orhan Torun">
+    <h1>Orhan Torun, PhD</h1>
+    <p class="contact"><span><a href="mailto:torunorhan@outlook.com">torunorhan@outlook.com</a></span><span><a href="https://orhan-t.github.io">orhan-t.github.io</a></span><span><a href="https://github.com/orhan-t">GitHub</a></span><span>Ankara, Türkiye</span></p>
   </header>
 
-  <div class="body">
-    <section>
-      <h2>Profile</h2>
-      <p class="profile">Signal processing engineer and researcher with over ten years of R&amp;D at <strong>TÜBİTAK İLTAREN</strong>. Designs and verifies <strong>FPGA signal-processing systems for radar and electronic warfare</strong>, and develops <strong>deep learning models for hyperspectral image denoising</strong> that adapt to each noisy image, including real-world noise never seen in training.</p>
-    </section>
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">PhD in Electrical and Electronics Engineering with more than ten years of R&amp;D experience in FPGA-based signal processing for radar and electronic warfare at TÜBİTAK İLTAREN. Takes algorithms from system design and simulation through RTL design, verification, and lab bring-up to working hardware. Doctoral research in deep learning for hyperspectral imaging produced self-adapting denoising networks that handle real-world noise unseen in training, and received the Adnan Köksal Dissertation Award. Author of 9 journal and conference publications.</p>
+  </section>
 
-    <section>
-      <h2>Education</h2>
-      <div class="entry">
-        <div class="entry-head"><h3>PhD, Electrical &amp; Electronics Engineering <small>· Hacettepe University</small><span class="gpa">GPA 3.88/4</span></h3><span class="when">2018 – 2024</span></div>
-        <p class="note">Dissertation: <i>Self-Information Empowered Deep Learning Approaches for HSI Denoising</i>. Supervised by Assoc. Prof. S. E. Yüksel Erdem and Prof. E. Erdem; TÜBİTAK project 123E385. Adnan Köksal Dissertation Award.</p>
-      </div>
-      <div class="entry">
-        <div class="entry-head"><h3>MSc, Electrical &amp; Electronics Engineering <small>· Hacettepe University</small><span class="gpa">GPA 3.88/4</span></h3><span class="when">2014 – 2017</span></div>
-        <p class="note">Thesis: <i>LiDAR Aided Spectral Segmentation on Hyperspectral Images</i></p>
-      </div>
-      <div class="entry">
-        <div class="entry-head"><h3>BSc, Electrical &amp; Electronics Engineering <small>· Hacettepe University</small><span class="gpa">GPA 3.80/4</span></h3><span class="when">2009 – 2014</span></div>
-        <p class="note">Ranked first in the class and selected as valedictorian.</p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Experience</h2>
-      <div class="entry">
-        <div class="entry-head"><h3>Chief Expert Researcher <small>· TÜBİTAK İLTAREN</small></h3><span class="when">2015 – Present</span></div>
-        <p class="where">Advanced Technologies Research Institute · Ankara</p>
-        <ul>
-          <li>System design and electronic-warfare algorithm development</li>
-          <li>RTL design and verification of FPGA signal-processing chains: a matched filter using overlap-add FFTs, a programmable range–Doppler radar, PRI tracking, and UART/SPI interfaces</li>
-          <li>System-level optimisation for high-speed, low-latency logic; signal-integrity and power analysis</li>
-          <li>Lab bring-up and debugging, Python test-automation tools, Git-based workflows</li>
-        </ul>
-      </div>
-      <div class="entry">
-        <div class="entry-head"><h3>Engineering Intern <small>· ASELSAN</small></h3><span class="when">Summer 2013</span></div>
-        <p class="where">Defence industry · unmanned systems and embedded programming</p>
-      </div>
-    </section>
-
-    <div class="cols">
-      <section>
-        <h2>Skills</h2>
-        <div class="skills">
-          <p><b>Hardware:</b> VHDL, Verilog, SystemVerilog, RTL verification, FPGA design flow</p>
-          <p><b>Signal processing:</b> radar, electronic warfare, DSP, image processing</p>
-          <p><b>Machine learning:</b> deep learning, CNNs, Transformers, self-supervised learning, HSI denoising, segmentation</p>
-          <p><b>Programming:</b> C, Python, MATLAB, Linux, Git</p>
-          <p><b>Languages:</b> Turkish, English</p>
-        </div>
-      </section>
-      <section>
-        <h2>Awards</h2>
-        <ul class="awards">
-          <li><span class="yr">2024</span><span><b>Adnan Köksal Dissertation Award</b></span></li>
-          <li><span class="yr">2016</span><span><b>The Optical Society Travel Grant</b>, Leipzig</span></li>
-          <li><span class="yr">2015</span><span><b>İhsan Doğramacı Outstanding Achievement Award</b></span></li>
-          <li><span class="yr">2014</span><span><b>Ranked first in the BSc class</b>, valedictorian</span></li>
-          <li><span class="yr">2009</span><span><b>Ranked first in high school</b></span></li>
-        </ul>
-      </section>
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <p><b>FPGA &amp; Hardware:</b> VHDL, Verilog, SystemVerilog, RTL Design &amp; Verification, FPGA Design Flow, Low-Latency Logic Optimization, Signal Integrity &amp; Power Analysis, Lab Bring-up, UART/SPI, PCIe</p>
+      <p><b>Signal Processing:</b> Radar &amp; Electronic Warfare, Matched Filtering, Overlap-Add FFT, Range–Doppler Processing, PRI Analysis &amp; Deinterleaving, Channelization, Image Processing</p>
+      <p><b>Machine Learning:</b> Deep Learning, CNNs, Transformers, Self-Supervised Learning, Hyperspectral Denoising &amp; Segmentation, Time-Series Foundation Models (TimesFM, LoRA), hls4ml</p>
+      <p><b>Programming &amp; Tools:</b> Python (PyTorch, TensorFlow, Qt), C, MATLAB, Linux, Git, Test Automation</p>
+      <p><b>Languages:</b> Turkish, English</p>
     </div>
+  </section>
 
-    <section>
-      <h2>Selected publications</h2>
-      <ol class="pubs">
-        <li><b>Hyperspectral image denoising via self-modulating convolutional neural networks</b><u>O. Torun</u>, S. E. Yuksel, E. Erdem, N. Imamoglu, A. Erdem · <i>Signal Processing</i>, vol. 214, 109248, 2024</li>
-        <li><b>Unsupervised segmentation of LiDAR fused hyperspectral imagery using pointwise mutual information</b><u>O. Torun</u>, S. E. Yuksel · <i>International Journal of Remote Sensing</i>, 42(17), 6461–6476, 2021</li>
-        <li><b>HSDSSM: A hybrid spectral denoising state-space model for hyperspectral images</b>T. Ozdemir, E. Erdem, <u>O. Torun</u>, S. E. Yuksel, A. Erdem · <i>IGARSS 2025</i>, pp. 1771–1775</li>
-        <li><b>Self-supervised calibration of the denoising networks for HSI</b><u>O. Torun</u>, S. E. Yuksel, E. Erdem, A. Erdem · <i>IGARSS 2024</i>, pp. 9277–9280</li>
-        <li><b>Deinterleaving of radar signals with stagger PRI and dwell-switch PRI types</b><u>O. Torun</u>, M. B. Kocamış, H. Abacı, S. B. Akdemir, A. Yıldırım · <i>SIU 2017</i>, IEEE</li>
-      </ol>
-    </section>
-  </div>
+  <section>
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Chief Expert Researcher – FPGA Signal Processing for Radar &amp; EW<span class="dot">•</span>2015 – Present</h3>
+      <p class="org">TÜBİTAK İLTAREN, Advanced Technologies Research Institute<span class="dot">•</span>Ankara, Türkiye</p>
+      <ul>
+        <li>Develop electronic-warfare algorithms and system architectures, and take them through to verified FPGA designs.</li>
+        <li>Designed and verified RTL (VHDL, Verilog, SystemVerilog) for FPGA signal-processing chains, including a matched filter using overlap-add FFTs, a programmable range–Doppler radar, and pulse-repetition-interval (PRI) tracking.</li>
+        <li>Built UART and SPI interfaces, and optimized high-speed, low-latency logic at the system level with signal-integrity and power analysis.</li>
+        <li>Bring up and debug FPGA hardware in the lab; wrote Python test-automation tools and work in Git-based development workflows.</li>
+        <li>Co-authored two IEEE SIU 2017 papers on deinterleaving radar pulse trains with stagger, dwell-switch, jittered, and agile PRIs.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Graduate Researcher – Hyperspectral Imaging &amp; Deep Learning<span class="dot">•</span>2014 – 2024</h3>
+      <p class="org">Hacettepe University<span class="dot">•</span>Ankara, Türkiye</p>
+      <ul>
+        <li>Developed SM-CNN, a hyperspectral denoising network whose spectral self-modulating residual blocks adapt to each input image at inference time; one model handles any number of bands and any image size, and it outperformed state-of-the-art methods on synthetic and real data (<i>Signal Processing</i>, 2024; code open-sourced).</li>
+        <li>Proposed a self-supervised calibration stage that adapts a trained denoiser to real-world noise unseen in training, using only the noisy image itself (IGARSS 2024).</li>
+        <li>Designed CST3D, a hybrid CNN–Transformer that pairs 3D convolutions with spectral and channel-wise self-attention, using learnable modulators to avoid the memory cost of full attention over hundreds of bands.</li>
+        <li>Developed unsupervised segmentation that fuses LiDAR elevation with hyperspectral data using normalized cuts, Schroedinger eigenmaps, and pointwise mutual information (MS thesis; <i>Int. J. Remote Sensing</i>, 2021).</li>
+        <li>Contributed to HSDSSM, a hybrid spectral state-space denoising model (IGARSS 2025); doctoral research supported by TÜBİTAK project 123E385.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Engineering Intern<span class="dot">•</span>Summer 2013</h3>
+      <p class="org">ASELSAN<span class="dot">•</span>Ankara, Türkiye</p>
+      <ul>
+        <li>Worked on unmanned systems and embedded programming in the defense industry.</li>
+      </ul>
+    </div>
+  </section>
 
-  <footer>
-    <span>Resume summary · all 9 publications with BibTeX, research and projects at <a href="https://orhan-t.github.io/#publications">orhan-t.github.io</a></span>
-    <span>Updated November 2026</span>
-  </footer>
+  <section>
+    <h2>Selected Projects</h2>
+    <ul>
+      <li><b>ESM Workstation</b> (Python, TimesFM): electronic-support analysis console that builds pulse descriptor words, deinterleaves pulse trains, classifies seven PRI modulation types, matches emitters against a threat library, and forecasts PRI with Google’s TimesFM 2.5 foundation model.</li>
+      <li><b>FPGA &amp; DSP designs:</b> PRI tracker, digital channelizer for wideband signals, wideband FFT processing, PCIe and flash-memory interface, and neural-network inference on FPGA with hls4ml.</li>
+      <li><b>Physics simulators</b> (Python, PyTorch, Qt): finite-difference solver for the 2-D acoustic wave equation and a multi-radar coverage and power simulator, each with a self-checking test suite.</li>
+      <li><b>Time-series forecasting:</b> LoRA fine-tuning of TimesFM 2.5 on Borsa İstanbul (BIST 100) data, with a TimesFM 3.0 forecasting dashboard.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu">
+      <p><b>PhD,</b> Electrical and Electronics Engineering - Hacettepe University, Ankara, Türkiye</p><p class="yr">2024</p>
+      <p class="note">Dissertation: <i>Self-Information Empowered Deep Learning Approaches for HSI Denoising</i> · GPA 3.88/4.00</p>
+      <p><b>MS,</b> Electrical and Electronics Engineering - Hacettepe University, Ankara, Türkiye</p><p class="yr">2017</p>
+      <p class="note">Thesis: <i>LiDAR Aided Spectral Segmentation on Hyperspectral Images</i> · GPA 3.88/4.00</p>
+      <p><b>BS,</b> Electrical and Electronics Engineering - Hacettepe University, Ankara, Türkiye</p><p class="yr">2014</p>
+      <p class="note">Ranked 1st in class (valedictorian) · GPA 3.80/4.00</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Published Work</h2>
+    <ul class="pubs">
+      <li>Ozdemir T, Erdem E, <b>Torun O</b>, Yuksel SE, Erdem A (2025). HSDSSM: A Hybrid Spectral Denoising State-Space Model for Hyperspectral Images, <b>IEEE International Geoscience and Remote Sensing Symposium (IGARSS)</b>, pp. 1771–1775.</li>
+      <li><b>Torun O</b>, Yuksel SE, Erdem E, Imamoglu N, Erdem A (2024). Hyperspectral Image Denoising via Self-Modulating Convolutional Neural Networks, <b>Signal Processing</b>, vol. 214, 109248.</li>
+      <li><b>Torun O</b>, Yuksel SE, Erdem E, Erdem A (2024). Self-Supervised Calibration of the Denoising Networks for HSI, <b>IEEE International Geoscience and Remote Sensing Symposium (IGARSS)</b>, pp. 9277–9280.</li>
+      <li><b>Torun O</b>, Yuksel SE (2021). Unsupervised Segmentation of LiDAR Fused Hyperspectral Imagery Using Pointwise Mutual Information, <b>International Journal of Remote Sensing</b>, 42(17), 6461–6476.</li>
+      <li><b>Torun O</b>, Yuksel SE (2017). LiDAR Aided Hyperspectral Images Segmentation Using Schroedinger Eigenmaps, <b>IEEE Signal Processing and Communications Applications Conference (SIU)</b>.</li>
+      <li><b>Torun O</b>, Kocamış MB, Abacı H, Akdemir SB, Yıldırım A (2017). Deinterleaving of Radar Signals with Stagger PRI and Dwell-Switch PRI Types, <b>IEEE Signal Processing and Communications Applications Conference (SIU)</b>.</li>
+      <li>Kocamış MB, <b>Torun O</b>, Abacı H, Akdemir ŞB, Yıldırım A (2017). Deinterleaving for Radars with Jitter and Agile Pulse Repetition Interval, <b>IEEE Signal Processing and Communications Applications Conference (SIU)</b>.</li>
+      <li><b>Torun O</b>, Yuksel SE (2016). Using k-Way Normalized Cuts to Integrate LiDAR and Hyperspectral Imagery for Segmentation, <b>Hyperspectral Imaging and Sounding of the Environment (HISE), Optica</b>, HTu3D-2.</li>
+      <li><b>Torun O</b>, Yuksel SE (2016). Hyperspectral Image Segmentation Using Normalized Cuts, <b>IEEE Signal Processing and Communications Applications Conference (SIU)</b>, pp. 1717–1720.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Honors &amp; Awards</h2>
+    <div class="awards">
+      <span>2024</span><span>Adnan Köksal Dissertation Award, for the PhD dissertation on hyperspectral image denoising</span>
+      <span>2016</span><span>The Optical Society (OSA) Travel Grant, Light, Energy and the Environment Congress, Leipzig, Germany</span>
+      <span>2015</span><span>İhsan Doğramacı Outstanding Achievement Award, Hacettepe University, Türkiye</span>
+      <span>2014</span><span>Ranked 1st in BS Class and Valedictorian, Electrical and Electronics Engineering, Hacettepe University</span>
+    </div>
+  </section>
 </main>
 
 </body>
